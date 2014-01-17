@@ -1,1 +1,1 @@
-Welcome to the tauCharts wiki!
+[[Plugin development]]
