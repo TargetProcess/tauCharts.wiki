@@ -20,10 +20,11 @@
 
 ### Some tips on using parameters passed to handlers:
 `render: function (context, tools)`
-* `tools.d3` d3 selection for chart container to draw something on top of chart
-* `tools.d3.layout('width|height')` chart area actual width or height
-* `tools.d3.mapper` data mapper from business area to chart representation
-* `tools.d3.mapper('%propertyname%').domain()` set or range of property values displayed on chart
+* `tools.svg` d3 selection for chart container to draw something on top of chart
+* `tools.svg.layout('width|height')` chart area actual width or height
+* `tools.html.left|right|above|below` d3 selection for div to draw something right|left|above|below the chart (see [legend](https://github.com/TargetProcess/tauCharts/blob/master/plugins/legend.js) or [datatable](https://github.com/TargetProcess/tauCharts/blob/master/plugins/datatable.js) plugins for example)
+* `tools.mapper` data mapper from business area to chart representation
+* `tools.mapper('%propertyname%').domain()` set or range of property values displayed on chart
 
 ```
 mouseover: function (context, tools)
