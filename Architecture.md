@@ -1,1 +1,0 @@
-![class diagram](http://f.cl.ly/items/1p3Z2X1C3Z3P3q3b302E/tauChartsClasses.png)
