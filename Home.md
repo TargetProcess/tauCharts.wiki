@@ -1,5 +1,1 @@
-[[tau.data API]]
-<br />
-[[Plugin development]]
-<br />
-[[Scatter plot mappings]]
+[Documentation](http://api.taucharts.com/), sir!
